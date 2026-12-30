@@ -1,0 +1,23 @@
+{
+  "latest_version": "2.2.0",
+  "rules_version": "2026.12.30-2",
+  "changelog": "Lumo for VK 2.2.0: повышенная стабильность и защита от вылетов, адаптивная тема настроек (Светлая/Тёмная + VK Blue), постоянная кнопка Lumo в чатах, автокадрирование видеокружков (480x480), удалённые сообщения остаются в чате с иконкой корзинки, иконки платформ собеседников, подробная информация о профиле, ручное прочтение чата, бесплатная музыка (ccMixter CC), расширенная кастомизация и новая векторная иконка.",
+  "ipa_url": "https://github.com/Koshalabeck/lumo-vk-ota/releases/latest",
+  "deb_url": "https://github.com/Koshalabeck/lumo-vk-ota/releases/latest",
+  "extra_ghost_read_methods": [
+    "messages.markasread",
+    "channels.markasread"
+  ],
+  "extra_ad_methods": [
+    "adsint.hidead",
+    "ads.getofficeusers"
+  ],
+  "extra_telemetry_methods": [
+    "stats.trackevents",
+    "statevents.add"
+  ],
+  "extra_ad_feed_keys": [
+    "ad_marker",
+    "promo_button"
+  ]
+}
